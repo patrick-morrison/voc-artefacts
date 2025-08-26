@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VOC Artefacts</title>
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <style>
+    :root{--gap:18px;--card-bg:#ffffff;--page-bg:#f7f8fa;--text:#0b1220;--muted:#546174}
+    html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;color:var(--text);background:var(--page-bg)}
+    header{padding:28px 24px 6px}
+    h1{margin:0;font-weight:600;font-size:20px}
+    p.lead{margin:6px 0 0;color:var(--muted);font-size:13px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:var(--gap);padding:22px;max-width:1200px;margin:0 auto}
+    .card{background:var(--card-bg);border-radius:10px;padding:10px;display:flex;flex-direction:column;align-items:stretch;box-shadow:0 1px 2px rgba(11,18,32,0.04);border:1px solid rgba(11,18,32,0.04)}
+    model-viewer{border-radius:6px;flex:0 0 auto;outline:none;height:280px}
+    /* align meta items to the start now that downloads are hidden */
+    .meta{padding-top:10px;display:flex;align-items:center;justify-content:flex-start;gap:12px}
+    .title{font-size:13px;color:var(--text);font-weight:600}
+    .sub{font-size:12px;color:var(--muted)}
+    /* hide download links */
+    .download{display:none}
+    footer{padding:16px 24px;color:var(--muted);font-size:12px;text-align:center}
+    @media (max-width:420px){.grid{padding:12px}.card{padding:10px}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>VOC Artefacts</h1>
+    <p class="lead">WA Museum experiment. Modelled with photogrammetry.</p>
+  </header>
+
+  <main class="grid">
+
+    <!-- Card: bat2240 -->
+    <div class="card">
+      <model-viewer loading="lazy" src="bat2240_stoneware_batavia.glb" alt="Stoneware Batavia" camera-controls auto-rotate ar ar-modes="webxr scene-viewer quick-look" exposure="1" environment-image="neutral"></model-viewer>
+      <div class="meta">
+        <div>
+          <div class="title">Stoneware Batavia</div>
+          <div class="sub">BAT2240</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card: bat2358 -->
+    <div class="card">
+      <model-viewer loading="lazy" src="bat2358_stoneware_batavia_wreck.glb" alt="Batavia wreck (stoneware)" camera-controls auto-rotate ar ar-modes="webxr scene-viewer quick-look" exposure="1" environment-image="neutral"></model-viewer>
+      <div class="meta">
+        <div>
+          <div class="title">Stoneware — Batavia Wreck</div>
+          <div class="sub">BAT2358</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card: bat3644 -->
+    <div class="card">
+      <model-viewer loading="lazy" src="bat3644_silver_object.glb" alt="Silver object" camera-controls auto-rotate ar ar-modes="webxr scene-viewer quick-look" exposure="1" environment-image="neutral"></model-viewer>
+      <div class="meta">
+        <div>
+          <div class="title">Silver Object</div>
+          <div class="sub">BAT3644</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card: batavia_hull_1629 -->
+    <div class="card">
+      <model-viewer loading="lazy" src="batavia_hull_1629.glb" alt="Batavia hull" camera-controls auto-rotate ar ar-modes="webxr scene-viewer quick-look" exposure="1" environment-image="neutral"></model-viewer>
+      <div class="meta">
+        <div>
+          <div class="title">Batavia Hull</div>
+          <div class="sub">WA Shipwrecks Museum</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card: batavia_portico -->
+    <div class="card">
+      <model-viewer loading="lazy" src="batavia_portico.glb" alt="Batavia portico" camera-controls auto-rotate ar ar-modes="webxr scene-viewer quick-look" exposure="1" environment-image="neutral"></model-viewer>
+      <div class="meta">
+        <div>
+          <div class="title">Portico (Batavia)</div>
+          <div class="sub">WA Shipwrecks Museum</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card: gt1384 -->
+    <div class="card">
+      <model-viewer loading="lazy" src="gt1384_elephant_tusk_vergulde_draeck_gilt_dragon.glb" alt="Elephant tusk — Gilt dragon" camera-controls auto-rotate ar ar-modes="webxr scene-viewer quick-look" exposure="1" environment-image="neutral"></model-viewer>
+      <div class="meta">
+        <div>
+          <div class="title">Elephant Tusk — Gilt Dragon</div>
+          <div class="sub">GT1384</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card: mh10 map -->
+    <div class="card">
+      <model-viewer loading="lazy" src="mh10_001_01_-__map_-_terrestrial_global.glb" alt="Terrestrial map" camera-controls auto-rotate ar ar-modes="webxr scene-viewer quick-look" exposure="1" environment-image="neutral"></model-viewer>
+      <div class="meta">
+        <div>
+          <div class="title">Terrestrial Map</div>
+          <div class="sub">MH10_001_01</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card: stoneware_medallion -->
+    <div class="card">
+      <model-viewer loading="lazy" src="stoneware_medallion_bat539b_bat21230__bat2609.glb" alt="Stoneware medallion" camera-controls auto-rotate ar ar-modes="webxr scene-viewer quick-look" exposure="1" environment-image="neutral"></model-viewer>
+      <div class="meta">
+        <div>
+          <div class="title">Stoneware Medallion</div>
+          <div class="sub">BAT539B / BAT21230 / BAT2609</div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>Built with model-viewer. AR support depends on your device/browser. Patrick Morrison 2025</footer>
+
+  <script>
+    // Mark model-viewers as lazy and defer loading their src until visible.
+    (function(){
+      const viewers = Array.from(document.querySelectorAll('model-viewer'));
+      if (!viewers.length) return;
+
+      // Add loading attribute (some browsers may respect it)
+      viewers.forEach(mv => mv.setAttribute('loading','lazy'));
+
+      // Move src -> data-src so the models don't download immediately
+      viewers.forEach(mv => {
+        const src = mv.getAttribute('src');
+        if (src) {
+          mv.setAttribute('data-src', src);
+          mv.removeAttribute('src');
+        }
+      });
+
+      function loadViewer(mv){
+        const src = mv.getAttribute('data-src');
+        if (src) {
+          mv.setAttribute('src', src);
+          mv.removeAttribute('data-src');
+        }
+      }
+
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              loadViewer(entry.target);
+              obs.unobserve(entry.target);
+            }
+          });
+        }, {rootMargin: '200px'});
+
+        viewers.forEach(mv => io.observe(mv));
+      } else {
+        // Fallback: load all immediately
+        viewers.forEach(loadViewer);
+      }
+    })();
+  </script>
+
+</body>
+</html>
